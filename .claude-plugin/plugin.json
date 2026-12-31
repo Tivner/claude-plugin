@@ -10,7 +10,10 @@
   },
   "homepage": "https://tivner.com/docs/connect-an-ai-agent",
   "repository": "https://github.com/Tivner/claude-plugin",
+  "documentationUrl": "https://tivner.com/docs/connect-an-ai-agent",
+  "supportUrl": "https://tivner.com/contact",
   "privacyPolicyUrl": "https://tivner.com/privacy",
+  "termsOfServiceUrl": "https://tivner.com/terms",
   "license": "MIT",
   "keywords": [
     "deploy",
