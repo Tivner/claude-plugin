@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tivner": {
+      "type": "http",
+      "url": "https://mcp.tivner.com/mcp"
+    }
+  }
+}

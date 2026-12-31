@@ -1,0 +1,26 @@
+{
+  "name": "tivner",
+  "displayName": "tivner",
+  "version": "1.0.0",
+  "description": "The cloud platform built for agent computers and agent-driven shipping. Your own dedicated server, run by an agentic DevOps engineer.",
+  "author": {
+    "name": "Tivner Ltd",
+    "email": "support@tivner.com",
+    "url": "https://tivner.com"
+  },
+  "homepage": "https://tivner.com/docs/connect-an-ai-agent",
+  "repository": "https://github.com/Tivner/claude-plugin",
+  "privacyPolicyUrl": "https://tivner.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "deploy",
+    "hosting",
+    "docker",
+    "github",
+    "postgresql",
+    "databases",
+    "logs",
+    "devops",
+    "agent-computers"
+  ]
+}
